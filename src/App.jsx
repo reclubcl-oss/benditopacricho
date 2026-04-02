@@ -28,21 +28,46 @@ function App() {
       </header>
 
       {/* Quienes Somos Section */}
-      <section id="quienes-somos" className="section-padding container">
-        <div className="section-header text-center">
-          <h2 className="title">¿QUIÉNES SOMOS?</h2>
-          <p className="text-secondary">Conoce al equipo detrás de la magia.</p>
-        </div>
-        
-        <div className="bento-grid team-grid">
-          {/* Team Members Placeholder */}
-          {[1, 2, 3, 4, 5, 6].map((i) => (
-            <div key={i} className="glass-card team-card text-center">
-              <div className="team-avatar"></div>
-              <h3 className="team-name">Miembro {i}</h3>
-              <p className="team-role text-secondary">Especialista</p>
-            </div>
-          ))}
+      <section id="quienes-somos" className="quienes-section">
+        <div className="container">
+          <div className="section-header text-center">
+            <h2 className="quienes-title">¿QUIÉNES SOMOS?</h2>
+          </div>
+
+          {/* Fila 1: 4 personas */}
+          <div className="team-row team-row-4">
+            {[
+              { nombre: 'Cote!', area: 'Área Marketing y creación', icono: '💡' },
+              { nombre: 'Dani!', area: 'Área Comercial', icono: '🤝' },
+              { nombre: 'David!', area: 'Área Logística', icono: '👥' },
+              { nombre: 'David!', area: 'Soporte Sitio Web', icono: '👥' },
+            ].map((member, i) => (
+              <div key={i} className="team-card">
+                <div className="team-avatar-circle"></div>
+                <h3 className="team-member-name">{member.nombre}</h3>
+                <p className="team-member-area">{member.area}</p>
+                <span className="team-icon">{member.icono}</span>
+              </div>
+            ))}
+          </div>
+
+          {/* Fila 2: 5 personas */}
+          <div className="team-row team-row-5">
+            {[
+              { nombre: 'Francis!', area: 'Área Administrativa', icono: '⚙️' },
+              { nombre: 'Cami!', area: 'Área Administrativa', icono: '⚙️' },
+              { nombre: 'David!', area: 'Área Fidelización', icono: '👥' },
+              { nombre: 'Fran!', area: 'Área Imagen y Marketing', icono: '💡' },
+              { nombre: 'Jhanns!', area: 'Área Grabación y Edición', icono: '▶️' },
+            ].map((member, i) => (
+              <div key={i} className="team-card">
+                <div className="team-avatar-circle"></div>
+                <h3 className="team-member-name">{member.nombre}</h3>
+                <p className="team-member-area">{member.area}</p>
+                <span className="team-icon">{member.icono}</span>
+              </div>
+            ))}
+          </div>
         </div>
       </section>
 

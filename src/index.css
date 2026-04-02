@@ -250,3 +250,106 @@ h1, h2, h3, h4, h5, h6 {
   margin-bottom: 0.5rem;
   color: #FFFFFF;
 }
+
+/* ===================================
+   SECCIÓN: ¿QUIÉNES SOMOS?
+   Colores según instrucciones PDF
+=================================== */
+.quienes-section {
+  background-color: #7B2D8B;
+  padding: 5rem 0;
+  width: 100%;
+}
+
+.quienes-title {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  color: #FFFFFF;
+  text-align: center;
+  margin-bottom: 3rem;
+  letter-spacing: -0.5px;
+}
+
+.team-row {
+  display: flex;
+  justify-content: center;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: #EDE0F5;
+  border: 2px solid #A855C8;
+  border-radius: 1.25rem;
+  padding: 1.5rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  width: 160px;
+  min-width: 140px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.team-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.team-avatar-circle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #A855C8, #7B2D8B);
+  margin-bottom: 0.5rem;
+  border: 3px solid #7B2D8B;
+}
+
+.team-member-name {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #7B2D8B;
+  margin: 0;
+}
+
+.team-member-area {
+  font-size: 0.78rem;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.team-icon {
+  font-size: 1.2rem;
+  margin-top: 0.25rem;
+}
+
+/* Responsive Mobile */
+@media (max-width: 768px) {
+  .team-row {
+    gap: 0.75rem;
+  }
+  .team-card {
+    width: 130px;
+    min-width: 120px;
+    padding: 1rem 0.75rem;
+  }
+  .team-avatar-circle {
+    width: 65px;
+    height: 65px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-row {
+    gap: 0.6rem;
+  }
+  .team-card {
+    width: calc(50% - 0.75rem);
+    min-width: 120px;
+  }
+}
